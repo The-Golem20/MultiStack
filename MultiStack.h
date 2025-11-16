@@ -4,7 +4,7 @@ template<typename T>
 class TMultiStack
 {
 private:
-	T* pData;           // Указатель на массив данных (camelCase для переменных)
+	T* pData;           // Указатель на массив данных
 	int* pTops;         // Указатели вершин стеков
 	int* pRanges;       // Границы стеков в массиве
 	int stacksCount;    // Количество стеков
@@ -208,5 +208,7 @@ public:
 			}
 		}
 	}
+
+	//я делаю новую ветку develop
 };
 
